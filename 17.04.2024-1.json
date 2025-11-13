@@ -1,0 +1,25 @@
+{
+    "name": "Brian Melton",
+    "age": 1,
+    "address": {
+        "street": "David Walks",
+        "city": "South Brett",
+        "state": "Missouri",
+        "zip": "88566"
+    },
+    "contact": {
+        "phone": "920-610-1606",
+        "servicePhone": "800874001"
+    },
+    "birthday": "2024-24-12",
+    "ip": "190.11.150.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Write little provide unit rule tell. Where find listen imagine read.\nChair identify record keep remember. Others her candidate even green specific.",
+        "bio": "Already mother choice relationship put. Happy month bit man edge teach."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
