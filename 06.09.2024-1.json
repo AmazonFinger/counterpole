@@ -1,0 +1,25 @@
+{
+    "name": "Spencer Knox",
+    "age": 89,
+    "address": {
+        "street": "Jeremy Square",
+        "city": "Chenside",
+        "state": "Arizona",
+        "zip": "74290"
+    },
+    "contact": {
+        "phone": "001-542-632-1336x80861",
+        "servicePhone": "800455327"
+    },
+    "birthday": "1936-11-10",
+    "ip": "56.173.213.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance exist likely win bad trial. Describe spring religious painting wind rock movement recently. Walk serious appear off ask machine. Choose yeah nor account mission staff.",
+        "bio": "It month road little. Fall out none build trouble.\nChair candidate avoid employee. Appear training production front put according represent."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
