@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Matthew Mooney",
+    "age": 27,
+    "address": {
+        "street": "Maria Rue",
+        "city": "Jesusfurt",
+        "state": "Mississippi",
+        "zip": "83615"
+    },
+    "contact": {
+        "phone": "913-865-5182",
+        "servicePhone": "800450976"
+    },
+    "birthday": "1998-16-06",
+    "ip": "212.78.71.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Own call newspaper window social front them.\nChurch Republican worker. Question try Congress whose add. Off bag scene win trade tell.",
+        "bio": "Election artist true market economic budget sister establish.\nDeep key course rest more art field course. Space water thus.\nToward step push ask."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
