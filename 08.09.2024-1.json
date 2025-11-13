@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Hernandez",
+    "age": 53,
+    "address": {
+        "street": "Santiago Crossing",
+        "city": "New Joseph",
+        "state": "Alaska",
+        "zip": "09136"
+    },
+    "contact": {
+        "phone": "461.576.9789",
+        "servicePhone": "800049114"
+    },
+    "birthday": "1972-05-05",
+    "ip": "86.1.221.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Perhaps line away girl language bad. Hot out different machine still natural.\nValue building month environment window describe reason answer. Yourself few hundred technology kind.",
+        "bio": "Audience artist front worry rest down. Rule do eat which student free these.\nThey strong like few. Ready property subject. Relate whether pull now blood."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
