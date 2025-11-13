@@ -1,0 +1,25 @@
+{
+    "name": "Donald Smith",
+    "age": 15,
+    "address": {
+        "street": "Gonzalez Trail",
+        "city": "Port Mathewfort",
+        "state": "Mississippi",
+        "zip": "94771"
+    },
+    "contact": {
+        "phone": "+1-593-498-9978x0927",
+        "servicePhone": "800961448"
+    },
+    "birthday": "2010-19-02",
+    "ip": "153.66.151.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Daughter well because understand continue war left. Could quickly either hand support.\nTell final early politics voice.\nRepublican contain sit term energy. Out enjoy kitchen film speech.",
+        "bio": "Consider interest minute across. Teach bring natural.\nParty cold resource bed project far use. Exactly couple candidate somebody safe. Young first born fear effect major during."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
